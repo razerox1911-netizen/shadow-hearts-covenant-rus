@@ -1,0 +1,26 @@
+{
+  "disc1": {
+    "dst_iso": "/home/razor/ps2/Shadow Hearts 2 Covenant CD/build/Shadow_Hearts_Covenant_RU_Disc_1.iso",
+    "sectors": 1904528,
+    "size_bytes": 3900473344,
+    "inplace": 352,
+    "appended": 211,
+    "sbtd_patches": 86,
+    "root_overrides": 2,
+    "sha256": "7378e9fd629f95f44a1c77e2d2992ad2e0c1c6918030740028904f9db0e9accc",
+    "sha1": "0dc6a4e6ee37f6ea19fe4bfb588ece4cf8f26636",
+    "crc32": "B63006DB"
+  },
+  "disc2": {
+    "dst_iso": "/home/razor/ps2/Shadow Hearts 2 Covenant CD/build/Shadow_Hearts_Covenant_RU_Disc_2.iso",
+    "sectors": 2129936,
+    "size_bytes": 4362108928,
+    "inplace": 352,
+    "appended": 211,
+    "sbtd_patches": 70,
+    "root_overrides": 2,
+    "sha256": "77a9f8eed55a791f7db073ea163877221393b6fdea605fae3e2be0e0c2bdb512",
+    "sha1": "befa7c2d2b7447780bca3fb54e8a5a0713b6e4b7",
+    "crc32": "C95F3DD2"
+  }
+}

@@ -1,0 +1,34 @@
+# Copyrighted game images, extracted assets, and build outputs
+disks/
+build/
+extracted/
+input/
+*.iso
+*.chd
+*.bin.tmp
+*.tmp
+
+# Emulator, BIOS, savestates, and local bug dumps
+/pcsx2/
+/bugs/
+*.p2s
+
+# Staged release mirror and unrelated local files
+Shadow Hearts Covenant RU/
+Universal_Game_Localization_RU_Prompt_*.md
+
+# Third-party research clones and redundant large exports
+research/
+localization/exports/
+
+# Raw extracted original graphics/font dumps (kept local)
+fonts/original/
+graphics/orig/
+graphics/original/
+
+# Precompiled local binaries & Python cache
+tools/bin/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/

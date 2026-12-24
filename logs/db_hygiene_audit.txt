@@ -1,0 +1,27 @@
+DB Hygiene Audit Summary
+========================================
+  Skipped (anim_id_mon_lib       ):   1104
+  Skipped (anim_id_npc_lib       ):    400
+  Skipped (asset_or_code_id      ):     42
+  Skipped (debug_map_db          ):    420
+  Skipped (dev_header_or_printf  ):   1008
+  Skipped (install_sjis          ):      7
+  Skipped (map_id                ):   3538
+  Skipped (punctuation_only      ):     24
+  Speaker genders populated      :  34047
+
+Updated counts by category (pending / skip / total / unique_en_pending):
+  msc_ui           pending= 33360  skip=  8055  total= 41415  unique_en=  1175
+  msc_dialogue     pending= 22569  skip=  2299  total= 24868  unique_en=  6719
+  msc_plate        pending=  8811  skip=   130  total=  8941  unique_en=   392
+  sbtd_cutscene    pending=  4756  skip=    87  total=  4843  unique_en=  4296
+  msd_menu         pending=  1864  skip=    88  total=  1952  unique_en=  1319
+  sshmes_name      pending=  1154  skip=    12  total=  1166  unique_en=   978
+  sshmes_desc      pending=   715  skip=    12  total=   727  unique_en=   694
+  msd_library      pending=   668  skip=  1504  total=  2172  unique_en=   523
+  msg_ui           pending=   631  skip=   127  total=   758  unique_en=   597
+  sshmes_battle    pending=   370  skip=     0  total=   370  unique_en=   310
+  msd_profile      pending=    64  skip=     0  total=    64  unique_en=    37
+  sshmes_tuto      pending=    45  skip=     0  total=    45  unique_en=    43
+  elf_system       pending=     2  skip=     0  total=     2  unique_en=     2
+  TOTAL            pending= 75009  skip= 12314  total= 87323  unique_en_overall= 16889

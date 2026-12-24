@@ -1,0 +1,30 @@
+Shadow Hearts: Covenant (PAL SLES-82030 / SLES-82031, v1.02) — Checksums
+==========================================================================
+
+[SOURCE DISC 1] Shadow Hearts 2 Covenant CD1.iso (UNTOUCHED)
+  Size:    3891527680 bytes (1900160 sectors)
+  SHA-256: 305019da0223dec5747f63f5a1b53ef0f6d7adbe45c44dda340cd6555a6b9107
+  SHA-1:   13fcbd58889032ab50104fd463ade912d2dd5a8c
+  CRC32:   092942F6
+
+[SOURCE DISC 2] Shadow Hearts 2 Covenant CD2.iso (UNTOUCHED)
+  Size:    4353163264 bytes (2125568 sectors)
+  SHA-256: bd62e29f41c37e24235b9d8d04483b5e23bb42fa3c980dde16b2778a749bdbd0
+  SHA-1:   afec7da261f5f860e9d558fec41efd028d5b9f1a
+  CRC32:   2E0EB2D5
+
+[BUILT RU DISC 1] Shadow_Hearts_Covenant_RU_Disc_1.iso
+  Size:    3900473344 bytes (1904528 sectors, DVD-5 OK)
+  SHA-256: 7378e9fd629f95f44a1c77e2d2992ad2e0c1c6918030740028904f9db0e9accc
+
+[BUILT RU DISC 2] Shadow_Hearts_Covenant_RU_Disc_2.iso
+  Size:    4362108928 bytes (2129936 sectors, DVD-5 OK)
+  SHA-256: 77a9f8eed55a791f7db073ea163877221393b6fdea605fae3e2be0e0c2bdb512
+
+[PATCH DISC 1] Shadow_Hearts_Covenant_RU_Disc_1.xdelta
+  SHA-256: af9ecd662d8f626693157b64a0b18e3112e4b11b1daa03ff5ab73591b206af39
+  Verified reverse-apply against clean Disc 1 ISO: EXACT SHA-256 MATCH
+
+[PATCH DISC 2] Shadow_Hearts_Covenant_RU_Disc_2.xdelta
+  SHA-256: 6ccf8acdc5827cffb170b6ca4a38e6d0b4242159c8e4a39bec13b024d6d52c1b
+  Verified reverse-apply against clean Disc 2 ISO: EXACT SHA-256 MATCH

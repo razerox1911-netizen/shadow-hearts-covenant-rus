@@ -1,0 +1,163 @@
+{
+  "mechanics": {
+    "Judgment Ring": {
+      "ru": "Кольцо Суда",
+      "short": "Кольцо Суда",
+      "notes": "Основная боевая механика"
+    },
+    "Hit Area": {
+      "ru": "Зона удара",
+      "short": "Удар"
+    },
+    "Strike Area": {
+      "ru": "Критическая зона",
+      "short": "Крит. зона"
+    },
+    "Step Area": {
+      "ru": "Зона шага",
+      "short": "Шаг"
+    },
+    "Fusion": {
+      "ru": "Слияние",
+      "short": "Слияние"
+    },
+    "Harmonixer": {
+      "ru": "Гармониксер",
+      "short": "Гармониксер"
+    },
+    "Graveyard": {
+      "ru": "Кладбище Душ",
+      "short": "Кладбище"
+    },
+    "Soul Energy": {
+      "ru": "Энергия Душ",
+      "short": "Эн. Душ"
+    },
+    "Malice": {
+      "ru": "Злоба",
+      "short": "Злоба"
+    },
+    "Crest Magic": {
+      "ru": "Магия Печатей",
+      "short": "Печати"
+    },
+    "Crest": {
+      "ru": "Печать",
+      "short": "Печать"
+    },
+    "Solomon's Key": {
+      "ru": "Ключ Соломона",
+      "short": "Ключ Солом."
+    },
+    "Sanity Points": {
+      "ru": "Очки рассудка",
+      "short": "ОР"
+    },
+    "SP": {
+      "ru": "ОР",
+      "short": "ОР"
+    },
+    "HP": {
+      "ru": "ОЗ",
+      "short": "ОЗ"
+    },
+    "MP": {
+      "ru": "ОМ",
+      "short": "ОМ"
+    },
+    "Berserk": {
+      "ru": "Безумие",
+      "short": "Безумие"
+    },
+    "Combo": {
+      "ru": "Комбо",
+      "short": "Комбо"
+    },
+    "Snap Shot": {
+      "ru": "Снимок",
+      "short": "Снимок"
+    },
+    "Album": {
+      "ru": "Альбом",
+      "short": "Альбом"
+    },
+    "Tarot": {
+      "ru": "Таро",
+      "short": "Таро"
+    },
+    "Aromatherapy": {
+      "ru": "Ароматерапия",
+      "short": "Арома"
+    },
+    "Stud Card": {
+      "ru": "Карта наряда",
+      "short": "Наряд"
+    },
+    "Wolf Bouts": {
+      "ru": "Волчьи бои",
+      "short": "Волчьи бои"
+    },
+    "Lottery": {
+      "ru": "Лотерея",
+      "short": "Лотерея"
+    },
+    "Pedometer": {
+      "ru": "Шагомер",
+      "short": "Шагомер"
+    },
+    "Ring Soul": {
+      "ru": "Дух Кольца",
+      "short": "Дух Кольца"
+    },
+    "Personal Skill": {
+      "ru": "Личный навык",
+      "short": "Личный навык"
+    },
+    "Key of Solomon": {
+      "ru": "Ключ Соломона",
+      "short": "Ключ Солом."
+    }
+  },
+  "elements": {
+    "Fire": "Огонь",
+    "Water": "Вода",
+    "Wind": "Ветер",
+    "Earth": "Земля",
+    "Light": "Свет",
+    "Dark": "Тьма",
+    "Non-Elemental": "Без стихии"
+  },
+  "stats": {
+    "P-ATK": "Ф.АТК",
+    "P-DEF": "Ф.ЗАЩ",
+    "S-ATK": "М.АТК",
+    "S-DEF": "М.ЗАЩ",
+    "AGL": "ЛВК",
+    "LCK": "УДЧ",
+    "STR": "СИЛ",
+    "VIT": "ВЫН",
+    "INT": "ИНТ",
+    "POW": "МОЩЬ"
+  },
+  "organizations": {
+    "Sapientes Gladio": "Сапиентес Гладио",
+    "Vatican": "Ватикан",
+    "Foreign Ministry": "МИД"
+  },
+  "locations": {
+    "Domremy": "Домреми",
+    "Le Havre": "Гавр",
+    "Paris": "Париж",
+    "Cannes": "Канны",
+    "Florence": "Флоренция",
+    "St. Petersburg": "Санкт-Петербург",
+    "Petrograd": "Петроград",
+    "Yokohama": "Иокогама",
+    "Nihonbashi": "Нихомбаси",
+    "Apoina Tower": "Башня Апоина",
+    "Neam Ruins": "Руины Неам",
+    "Wales": "Уэльс",
+    "Southampton": "Саутгемптон",
+    "Shadow Hearts": "Shadow Hearts"
+  }
+}
